@@ -18,19 +18,16 @@ En este programa logramos hacer que un LED parpadee a cierta velocidad aumentand
 
 ¿Qué elementos utilicé en esta práctica?
 
-- Item A
-  - Subitem A.1
-  - Subitem A.2
-  - Temporizador 555
-  - Capacitor electrolítico de 33 μF
-  - Capacitor electrolítico de 10 μF
-  - Capacitor cerámico de 10 nF
-  - Resistencia 1 KΩ
-  - Resistencia 15 KΩ
-  - Resistencia 220 Ω
-  - LED azul
-  - Cables de puente
-  - Protoboard
+- Temporizador 555
+- Capacitor electrolítico de 33 μF
+- Capacitor electrolítico de 10 μF
+- Capacitor cerámico de 10 nF
+- Resistencia 1 KΩ
+- Resistencia 15 KΩ
+- Resistencia 220 Ω
+- LED azul
+- Cables de puente
+- Protoboard
 
 ---
 
@@ -478,4 +475,23 @@ while True:
     # cv2.line(imagen, punto1, punto2, color, grosor, tipo de linea)
     cv2.line(frame, (0, 0), (280, 80), (0, 255, 0), thickness=3, lineType=cv2.LINE_AA)
     # cv2.circle(imagen, centro, radio, color, grosor (-1 es lleno), tipo de linea)
-    cv2.circle(frame, (230, 1
+    cv2.circle(frame, (230, 180), 40, (0, 0, 255), thickness=-1, lineType=cv2.LINE_AA)
+    # cv2.putText(imagen, texto, origen, fuente, escala, color, grosor, tipo de linea)
+    cv2.putText(
+        frame,
+        "OpenCV",
+        (50, 140),
+        cv2.FONT_HERSHEY_SIMPLEX,
+        1.2,
+        (255, 255, 255),
+        2,
+        cv2.LINE_AA,
+    )
+
+    cv2.imshow("Dibujos", frame)
+    if cv2.waitKey(1) & 0xFF == ord('q'):  # presiona 'q' para salir
+        break
+
+cap.release()
+cv2.destroyAllWindows()
+```
