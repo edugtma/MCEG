@@ -498,4 +498,12 @@ cv2.destroyAllWindows()
 ### Proyecto final
 Estas ultimas practicas se trataron de poder hacer que nuestro primer proyecto el carro se moviera autonomamente, cada uno de los codigos mostrados anteriormente fueron usados de alguna manera para que nustro carro funcionara sin fallos,para evitar la corrupcion de codigo o imagenes fallidas preferimos que nuestra compañera se encargara de documentar el ultimo proyecto.
 ## De que trato 
-De que trato nueastro proyecto, con el auto de el ultimo proyecto modificamos su codigo para que pudiera detectar un codigo puesto sobre el, depsues de eso se le dio la idicacion de seguir una pelota verde, usamos el codigo que permite con la camara aislar todos los demas colores, una ves lograva llegar a su objetivo principal, la pelota y su error fuera cero, cambiaba de objetibo hacia una porteria, en este caso usamos el poder dibujar objetos enla camra para delimitar el rectangulo de la porteria, nuestro equipo logro ganar por una serie de sucesos de muchisima suerte.
+1.- Modificación del auto: Agarramos el auto del último proyecto y modificamos su código para que pudiera detectar un código puesto sobre él, sirviendo como el arranque de lo que tenía que hacer.
+
+2.- Seguimiento de la pelota verde: Después de eso, se le dio la indicación de seguir una pelota verde, usando el código que permite con la cámara aislar todos los demás colores para enfocarse solo en ella.
+
+3.- Cambio de objetivo a la portería: Una vez lograba llegar a su objetivo principal la pelota y su error fuera cero,aqui tuvimos varios problemas porque nunca llegaba 0 el error y se seguia intentando acomodar, aumentamos el limite de error y se soluciono, despues de eso cambiaba de objetivo hacia una portería.
+
+4.- Delimitación de la portería: En este caso usamos el poder dibujar objetos en la cámara para delimitar el rectángulo de la portería y tener marcada la zona.
+
+5.- Resultado: Al final, nuestro equipo logró ganar por una serie de sucesos de muchísima suerte que se fueron dando.
