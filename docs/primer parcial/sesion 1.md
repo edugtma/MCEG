@@ -495,7 +495,7 @@ while True:
 cap.release()
 cv2.destroyAllWindows()
 ```
-### proyecto final
+### Proyecto final
 Estas ultimas practicas se trataron de poder hacer que nuestro primer proyecto el carro se moviera autonomamente, cada uno de los codigos mostrados anteriormente fueron usados de alguna manera para que nustro carro funcionara sin fallos,para evitar la corrupcion de codigo o imagenes fallidas preferimos que nuestra compañera se encargara de documentar el ultimo proyecto.
-## de que trato 
+## De que trato 
 De que trato nueastro proyecto, con el auto de el ultimo proyecto modificamos su codigo para que pudiera detectar un codigo puesto sobre el, depsues de eso se le dio la idicacion de seguir una pelota verde, usamos el codigo que permite con la camara aislar todos los demas colores, una ves lograva llegar a su objetivo principal, la pelota y su error fuera cero, cambiaba de objetibo hacia una porteria, en este caso usamos el poder dibujar objetos enla camra para delimitar el rectangulo de la porteria, nuestro equipo logro ganar por una serie de sucesos de muchisima suerte.
